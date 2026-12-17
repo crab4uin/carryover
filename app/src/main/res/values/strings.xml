@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Carryover</string>
+    <string name="widget_name">Carryover to-dos</string>
+    <string name="widget_description">Today\'s to-dos. Unfinished tasks carry over to tomorrow.</string>
+    <string name="widget_title">Today</string>
+    <string name="today">Today</string>
+    <plurals name="count_left">
+        <item quantity="one">%d to do</item>
+        <item quantity="other">%d to do</item>
+    </plurals>
+    <string name="count_all_done">All done</string>
+    <string name="count_empty">Nothing yet</string>
+    <string name="empty_widget">Tap + to add a task</string>
+    <string name="empty_app">No tasks yet. Add one below.</string>
+    <string name="how_it_works">Tap a task to tick it. Ticked tasks clear at midnight; anything unfinished carries over to tomorrow. Long-press a task to delete it.</string>
+    <string name="add_task">Add task</string>
+    <string name="add">Add</string>
+    <string name="add_hint">What needs doing?</string>
+    <string name="kind_once">Once (carries over until done)</string>
+    <string name="kind_daily">Every day</string>
+    <string name="kind_days">On certain days</string>
+    <string name="repeats">Repeats</string>
+    <string name="overdue">Carried over</string>
+    <string name="state_done">Done</string>
+    <string name="state_todo">To do</string>
+    <string name="pin_widget">Add widget</string>
+    <string name="delete_title">Delete this task?</string>
+    <string name="delete">Delete</string>
+    <string name="error_empty">Type a task first</string>
+    <string name="error_no_days">Pick at least one day</string>
+    <string name="error_full">Your list is full. Delete some tasks first.</string>
+</resources>

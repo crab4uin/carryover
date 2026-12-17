@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ground">#282263</color>
+    <color name="box">#3B3671</color>
+    <color name="ink">#FFFFFF</color>
+    <color name="ink_soft">#C4C3D4</color>
+    <color name="accent">#C3BAFF</color>
+    <color name="on_accent">#282263</color>
+    <color name="track">#4D487E</color>
+</resources>
